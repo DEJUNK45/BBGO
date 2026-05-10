@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BBGO — Ad service in Thailand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ HERO + NAV ============ -->
+<header class="hero-wrap" data-screen-label="01 Hero">
+  <div class="hero">
+    <img class="hero-img" alt="Tropical Thailand beach with palm trees and turquoise water"
+         src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=2000&q=80" />
+
+    <nav class="nav">
+      <div style="display:flex; align-items:center; gap:46px;">
+        <a class="brand" href="#"><span class="brand-dot"></span>BBGO</a>
+        <div class="nav-links">
+          <a href="#categories">Browse</a>
+          <a href="#trending">Trending</a>
+          <a href="#how">How it works</a>
+          <a href="#help">Help</a>
+        </div>
+      </div>
+      <div class="nav-right">
+        <button class="icon-btn lang-btn" aria-label="Language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+          EN
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <button class="icon-btn" aria-label="Profile">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>
+        </button>
+        <button class="btn btn-white">Create an Ad</button>
+      </div>
+    </nav>
+
+    <div class="hero-body">
+      <p class="hero-eyebrow">Post your ads here · Raise them to the top · Earn even more</p>
+      <h1 class="hero-title">Ad service in <em>Thailand</em></h1>
+      <div class="hero-cta">
+        <button class="btn btn-green btn-lg">
+          Create an Ad
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-meta">
+      <span class="dot"></span> 2,481 ads posted today · 47 cities
+    </div>
+  </div>
+
+  <!-- Search bar floats over the hero edge -->
+  <div class="search-wrap">
+    <div class="search" role="search">
+      <div class="search-field">
+        <span class="ico">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        </span>
+        <span class="label"><small>Category</small>All categories</span>
+        <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <div class="search-field">
+        <span class="ico">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </span>
+        <span class="label"><small>Keyword</small>I'm searching for…</span>
+      </div>
+      <div class="search-field">
+        <span class="ico">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7.5 7-13A7 7 0 005 9c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </span>
+        <span class="label"><small>Location</small>All Thailand</span>
+        <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <div class="search-field">
+        <span class="ico">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 9h6M9 13h4M9 17h6"/></svg>
+        </span>
+        <span class="label"><small>Price range</small>USD 500 – 10,500</span>
+        <svg class="caret" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+      </div>
+      <button class="search-go" aria-label="Search">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ Popular searches (matching reference) ============ -->
+<section class="popular" id="popular" data-screen-label="02 Popular searches">
+  <div class="cat-row">
+    <div class="cat-bubble">
+      <img class="img" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=600&q=80" alt="Real Estate" />
+      <div class="tint" style="background: var(--pill-blue);"></div>
+      <div class="label">Real<br/>Estate</div>
+    </div>
+    <div class="popular-card">
+      <div>
+        <h2>Popular<br/>searches</h2>
+        <p class="sub">What people are looking for right now.</p>
+      </div>
+      <div class="chips">
+        <button class="chip">Baby shirts</button>
+        <button class="chip">Costume shoes</button>
+        <button class="chip">Jeans</button>
+        <button class="chip">Fashion</button>
+        <button class="chip active">iPad</button>
+        <button class="chip">Levi's</button>
+        <button class="chip">Rolex</button>
+        <button class="chip">Shot glasses</button>
+        <button class="chip">Macbook</button>
+        <button class="chip">Homepod</button>
+        <button class="chip">Air fryer</button>
+        <button class="chip">Sneakers</button>
+      </div>
+    </div>
+    <div class="cat-bubble">
+      <img class="img" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=600&q=80" alt="Beauty" />
+      <div class="tint" style="background: var(--pill-pink);"></div>
+      <div class="label">Beauty<br/>&amp; Health</div>
+    </div>
+    <div class="cat-bubble">
+      <img class="img" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=80" alt="Home" />
+      <div class="tint" style="background: var(--pill-peach);"></div>
+      <div class="label">All<br/>for Home</div>
+    </div>
+    <div class="cat-bubble">
+      <img class="img" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=80" alt="Cars" />
+      <div class="tint" style="background: var(--pill-lilac);"></div>
+      <div class="label">Cars<br/>&amp; Motors</div>
+    </div>
+    <div class="cat-bubble">
+      <img class="img" src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=600&q=80" alt="Pets" />
+      <div class="tint" style="background: var(--pill-mint);"></div>
+      <div class="label">Pets<br/>&amp; Staff</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Browse all categories ============ -->
+<section class="section shell" id="categories" data-screen-label="03 Categories">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow"><span style="width:6px;height:6px;border-radius:999px;background:currentColor;"></span> Browse 32 categories</span>
+      <h2>Find anything,<br/>anywhere in Thailand.</h2>
+    </div>
+    <p>From a beachside studio in Phuket to a vintage scooter in Chiang Mai — millions of new ads every month, organized so you find them in seconds.</p>
+  </div>
+
+  <div class="cats" id="categories-container">
+    <!-- Categories will be loaded dynamically here -->
+  </div>
+</section>
+
+<!-- ============ Trending listings ============ -->
+<section class="section shell" id="trending" data-screen-label="04 Trending">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Trending now</span>
+      <h2>Fresh ads, raised<br/>to the top.</h2>
+    </div>
+    <p>Listings boosted by sellers in the last 24 hours. Tap any card to see photos, location and contact details.</p>
+  </div>
+
+  <div class="listings" id="listings-container">
+    <!-- Listings will be loaded dynamically here -->
+  </div>
+
+  <div style="display:flex; justify-content:center; margin-top: 38px;">
+    <button class="btn btn-ghost btn-lg">View all 73,420 ads
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section class="section shell" id="how" data-screen-label="05 How it works">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">How it works</span>
+      <h2>Sell in three<br/>simple steps.</h2>
+    </div>
+    <p>It's free to post. Boost any ad to keep it pinned at the top of the search and category pages for 7 or 30 days.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <span class="step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="9" cy="9" r="1.5"/></svg></span>
+      <div class="num">01</div>
+      <h3>Snap &amp; describe</h3>
+      <p>Add up to 10 photos and a clear title. Our editor suggests pricing based on what comparable items sold for last week.</p>
+    </div>
+    <div class="step">
+      <span class="step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span>
+      <div class="num">02</div>
+      <h3>Boost to the top</h3>
+      <p>One tap pushes your ad above everything else for the search terms that matter. Pause or extend any time.</p>
+    </div>
+    <div class="step">
+      <span class="step-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 01-4 4H8l-5 4V6a4 4 0 014-4h10a4 4 0 014 4z"/><circle cx="9" cy="11" r="1"/><circle cx="13" cy="11" r="1"/><circle cx="17" cy="11" r="1"/></svg></span>
+      <div class="num">03</div>
+      <h3>Chat &amp; close</h3>
+      <p>Buyers contact you in-app — no phone numbers shared until you choose. Built-in escrow available for items over $500.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Stats ============ -->
+<section class="section shell" data-screen-label="06 Stats">
+  <div class="stats">
+    <h2>Thailand's marketplace,<br/>powered by people.</h2>
+    <div class="stat"><div class="num">2.4M</div><div class="lbl">Active users</div></div>
+    <div class="stat"><div class="num">73K</div><div class="lbl">Ads this week</div></div>
+    <div class="stat"><div class="num">47</div><div class="lbl">Cities</div></div>
+  </div>
+</section>
+
+<!-- ============ Testimonials ============ -->
+<section class="section shell" data-screen-label="07 Testimonials">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">Loved by sellers</span>
+      <h2>Stories from BBGO.</h2>
+    </div>
+    <p>Real sellers, real cities. Every one of them sold their first listing in under a week.</p>
+  </div>
+  <div class="tcards">
+    <div class="tcard">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+      </div>
+      <p>"Listed my apartment on a Sunday evening, had three viewings booked by Tuesday. The boost cost me less than a single classified in the local paper."</p>
+      <div class="who">
+        <div class="ava"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="" /></div>
+        <div><div class="name">Apinya S.</div><div class="role">Property owner · Bangkok</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+      </div>
+      <p>"I run a small vintage motorcycle shop. BBGO sends me serious buyers — not tire-kickers. The escrow makes shipping out of province actually feasible."</p>
+      <div class="who">
+        <div class="ava"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="" /></div>
+        <div><div class="name">Niran T.</div><div class="role">Vintage dealer · Chiang Mai</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="stars">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+      </div>
+      <p>"As an expat, listing furniture before moving back was painless. Posted in English, the app translated my chats with local buyers in real time."</p>
+      <div class="who">
+        <div class="ava"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="" /></div>
+        <div><div class="name">Sara L.</div><div class="role">Expat · Phuket</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section shell" data-screen-label="08 CTA">
+  <div class="cta">
+    <div>
+      <span class="eyebrow" style="background: rgba(255,255,255,0.18); color: white;">Free to post</span>
+      <h2>Got something to sell?<br/>Get it in front of 2.4M people today.</h2>
+      <p>Posting an ad takes about 90 seconds. Boost it whenever you're ready.</p>
+      <div class="cta-actions">
+        <button class="btn btn-white btn-lg">Create an Ad
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+        <button class="btn btn-lg" style="background: rgba(255,255,255,0.15); color: white; backdrop-filter: blur(4px);">Get the app</button>
+      </div>
+    </div>
+    <div class="cta-img">
+      <img alt="App screenshot — phone mockup placeholder"
+           src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80"
+           style="width:100%; height:100%; object-fit:cover;" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer class="footer" id="help" data-screen-label="09 Footer">
+  <div class="footer-grid">
+    <div>
+      <a class="brand" href="#"><span class="brand-dot"></span>BBGO</a>
+      <p class="footer-about">Thailand's friendliest classifieds marketplace. From Bangkok lofts to Phuket scooters — post in 90 seconds, sell in days.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V5h-3a4 4 0 00-4 4v2H7v4h3v8h4v-8h3l1-4h-4V9a1 1 0 011-1z"/></svg></a>
+        <a href="#" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21l-6.522 7.46L22 22h-6.844l-4.78-6.176L4.8 22H2.04l6.984-7.99L2 2h6.99l4.32 5.71L18.244 2zm-2.4 18h1.68L7.244 4H5.464l10.38 16z"/></svg></a>
+        <a href="#" aria-label="LINE"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.86 5.34 4.7 6.78-.13.46-.84 2.93-.96 3.43-.15.62.23.62.48.45.2-.13 3.18-2.16 4.46-3.04.43.06.87.09 1.32.09 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg></a>
+      </div>
+    </div>
+    <div class="col">
+      <h4>Marketplace</h4>
+      <a href="#">Browse all</a>
+      <a href="#">Trending</a>
+      <a href="#">Deals near you</a>
+      <a href="#">New arrivals</a>
+      <a href="#">Boosted ads</a>
+    </div>
+    <div class="col">
+      <h4>For sellers</h4>
+      <a href="#">Post an ad</a>
+      <a href="#">Boost &amp; pricing</a>
+      <a href="#">Seller hub</a>
+      <a href="#">Escrow &amp; safety</a>
+      <a href="#">Mobile app</a>
+    </div>
+    <div class="col">
+      <h4>Company</h4>
+      <a href="#">About BBGO</a>
+      <a href="#">Careers</a>
+      <a href="#">Press</a>
+      <a href="#">Trust &amp; safety</a>
+      <a href="#">Contact us</a>
+    </div>
+    <div class="col">
+      <h4>Get the newsletter</h4>
+      <p style="font-size:13px; color: rgba(255,255,255,0.65); margin: 0;">A weekly handful of the best new listings, picked by humans.</p>
+      <form class="subscribe" onsubmit="event.preventDefault();">
+        <input type="email" placeholder="you@email.com" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 BBGO Marketplace Co. Ltd. · Bangkok, Thailand.</span>
+    <span>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+      <a href="#">Cookies</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+  // light interactions
+  document.querySelectorAll('.chip').forEach(c => {
+    c.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+      c.classList.add('active');
+    });
+  });
+  
+  function attachFavListeners() {
+    document.querySelectorAll('.listing-fav').forEach(b => {
+      b.addEventListener('click', e => {
+        e.stopPropagation();
+        b.classList.toggle('on');
+        if (b.classList.contains('on')) {
+          b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.35-9.5-8.5C.7 9.7 2.5 6 6 6c2 0 3.5 1.2 4 2.5C10.5 7.2 12 6 14 6c3.5 0 5.3 3.7 3.5 6.5C19 16.65 12 21 12 21z"/></svg>';
+        } else {
+          b.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.35-9.5-8.5C.7 9.7 2.5 6 6 6c2 0 3.5 1.2 4 2.5C10.5 7.2 12 6 14 6c3.5 0 5.3 3.7 3.5 6.5C19 16.65 12 21 12 21z"/></svg>';
+        }
+      });
+    });
+  }
+
+  // Fetch Data from API
+  async function fetchBackendData() {
+    try {
+      const [catRes, listRes] = await Promise.all([
+        fetch('/api/categories'),
+        fetch('/api/listings')
+      ]);
+
+      const categories = await catRes.json();
+      const listings = await listRes.json();
+
+      // Render Categories
+      const catContainer = document.getElementById('categories-container');
+      catContainer.innerHTML = categories.map(cat => `
+        <a class="cat"><span class="icon-tile" style="background: ${cat.color};">${cat.icon}</span><div class="meta"><div class="name">${cat.name}</div><div class="count">${cat.count}</div></div></a>
+      `).join('');
+
+      // Render Listings
+      const listContainer = document.getElementById('listings-container');
+      listContainer.innerHTML = listings.map(list => `
+        <article class="listing">
+          <div class="listing-thumb">
+            <img alt="${list.title}" src="${list.image}" />
+            ${list.badge ? `<span class="badge ${list.badgeColor || ''}">${list.badge}</span>` : ''}
+            <button class="listing-fav ${list.saved ? 'on' : ''}" aria-label="Save">
+              ${list.saved 
+                ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-4.35-9.5-8.5C.7 9.7 2.5 6 6 6c2 0 3.5 1.2 4 2.5C10.5 7.2 12 6 14 6c3.5 0 5.3 3.7 3.5 6.5C19 16.65 12 21 12 21z"/></svg>'
+                : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.35-9.5-8.5C.7 9.7 2.5 6 6 6c2 0 3.5 1.2 4 2.5C10.5 7.2 12 6 14 6c3.5 0 5.3 3.7 3.5 6.5C19 16.65 12 21 12 21z"/></svg>'}
+            </button>
+          </div>
+          <div class="listing-body">
+            <p class="listing-price">${list.price} ${list.priceUnit ? `<span style="font-size:12px; color: var(--muted); font-weight:600;">${list.priceUnit}</span>` : ''}</p>
+            <h3 class="listing-title">${list.title}</h3>
+            <div class="listing-foot">
+              <span class="loc"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-7.5 7-13A7 7 0 005 9c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>${list.location}</span>
+              <span>${list.time}</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      attachFavListeners();
+
+    } catch (error) {
+      console.error('Error fetching data:', error);
+    }
+  }
+
+  fetchBackendData();
+</script>
+
+</body>
+</html>
